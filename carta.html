@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Evaluacion</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+ <header>
+    <img src="castroo (1).png" alt="Logo Sirioty" class="logo">
+    <h2>Amor puro en cada bocado</h2>
+    </header>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="carta.html">Carta</a>
+        <a href="reservas.html">reservas</a>
+</nav>
+<body>
+    <main class="contenedor-principal">
+        <section>
+        <div class="columna">
+            <div class="caja">
+            <button onclick="mostrarentradas()">Entradas</button>    
+            </div>
+            <div class="caja">
+            <button onclick="mostrarPlatosprincipal()">Platos principales</button>       
+            </div>
+        </div>
+        <div class="columna">
+            <div class="caja">
+            <button onclick="mostrarBebidas()">Bebidas</button>        
+            </div>
+            <div class="caja">
+            <button onclick="mostrarPostres()">Postres</button>    
+            </div>
+        </div>
+        </section>
+        
+        <section class="textocuadro">
+         <div id="Entradas">
+
+            <h1> Entradas: </h1>
+            <h2>El Cabe: Pollo Crispy, Tequeños de mozzarella, Rolls de carne picada y cheddar fundido.
+                Popitos felices: Rabas, Sanguches de miga de JYQ
+            </h2> 
+            <h2>Popitos felices: Rabas, Sanguches de miga de JYQ
+            </h2>
+            <h2> VioVio: Provoleta, Rodajitas de JYQ y Salame.
+            </h2>
+         </div>
+
+         <div id="Platosprincipales" style="display: none;">
+            <h1> Hamburguesas: </h1>
+    	    <h2>PauPau: Pan de queso, 2 medallones de carne 90g, JYQ, Lechuga y Tomate</h2>
+	        <h2>Popi Jr: Pan de queso, 4 medallones de carne 90g, mayonesa, ketchup, cebolla salteada, Queso Cheddar y Panceta.</h2>
+	        <h2>Bombastic Chesse: Pan de queso, 2 medallones  de carne 90g, Salsa Tasty, Aros de cebolla, Queso Cheddar, Cebolla morada </h2>
+    	     <h1>Pastas:</h1>
+        <h2>Maestro splinter: ñoquis, salsa de verdeo, crema y queso parmesano</h2> 
+        <h2>Pesere pepe: Fideos con tuco y queso parmesano</h2>
+       <h2>La Dinastia: Sorrentinos de JYQ o Carne y queso parmesano</h2> 
+    	 <h1>Pizzas:</h1>
+	    <h2>Momoy: Salsa de tomate, mozzarella, 8 huevos fritos, 2  Bandejas de papas y Pancetas</h2>
+	    <h2>Bayito:Salsa de tomate, mozzarella, huevo molido, aceitunas, jamon cocido</h2>
+	    <h2>Sirio: Salsa de tomate, 4 quesos, cebolla caramelizada y champiñon</h2>
+    	<h1>Empanadas:</h1>
+ 	    <h2>Tulian: Empanada de JYQ</h2>
+	    <h2>LZ10: Empanada de carne dulce</h2>
+	    <h2> CUTI: Empanada de pollo</h2>
+    	<h1>Milanesas:</h1>
+	    <h2>Tony Monroe: Milanesa a caballo con papas fritas/puré de papa</h2>
+	    <h2>Chori: Milanesa con cheddar y bacon con papas fritas/puré de papa</h2>
+	    <h2>Solifican12 :Milanesa napolitana con papas fritas o puré de papa</h2>                   
+         </div>
+
+         <div id="Bebidas" style="display: none;">
+            <h2> Agua </h2>
+            <h2> Soda </h2>
+            <h2> Gaseosas linea coca </h2>
+
+         </div>
+        <div id="Postres" style="display: none;">
+            <h2>Helado (con/sin Brownie)</h2>
+            <h2>Tiramisú</h2>
+             <h2>Postrecito oreo</h2>   
+             <h2>Ensalada de frutas</h2>  
+             <h2>Bold de serenitos con rocklets</h2>  
+             <h2>Turron de Quaker</h2>   
+        </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
